@@ -4,6 +4,7 @@ pipeline {
     environment {
         DOCKER_IMAGE = "rupasindhu/devops-practice"
         DOCKER_CREDENTIALS_ID = "86b3adb3-3edb-4b99-a1aa-790b616e127e"
+        KUBECONFIG = "C:\\ProgramData\\Jenkins\\.kube\\config"
     }
 
     stages {
